@@ -1,0 +1,5 @@
+![CanopyDensity](https://github.com/wtPrice/wtPrice.github.io/assets/169125006/7483349e-7af2-4a9e-bae6-d60b67a0c797)
+![canopyHeight](https://github.com/wtPrice/wtPrice.github.io/assets/169125006/ed02364d-ebe8-410d-a0d6-71ade7bcfd78)
+![canopyRadius](https://github.com/wtPrice/wtPrice.github.io/assets/169125006/0d333c48-6335-4e11-b7f2-3dd9361a3da5)
+![TreeHeight](https://github.com/wtPrice/wtPrice.github.io/assets/169125006/00a42bfe-3871-4e69-8941-9d597e885414)
+![TrimLevels](https://github.com/wtPrice/wtPrice.github.io/assets/169125006/c07bfe29-a412-421f-be88-047b53f51a06)
